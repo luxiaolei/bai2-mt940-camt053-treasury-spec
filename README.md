@@ -2,7 +2,7 @@
 
 A technical pre-flight checklist for treasury analysts, ERP engineers, and corporate controllers parsing, normalizing, and reconciling BAI2, SWIFT MT940, and ISO 20022 `camt.053` bank statement files.
 
-Never upload raw corporate bank statements, IBAN/account numbers, counterparty names, or sweep balances to third-party web converters just to inspect balances or export CSVs. You can parse BAI2, MT940, and `camt.053` XML files, reconcile opening/closing control totals, and normalize transactions locally in browser RAM at **[audit.intellifin.org/treasury](https://audit.intellifin.org/treasury/?utm_source=github&utm_medium=checklist)** (zero bytes uploaded, verifiable in browser DevTools).
+Never upload raw corporate bank statements, IBAN/account numbers, counterparty names, or sweep balances to third-party web converters just to inspect balances or export CSVs. You can parse BAI2, MT940, and `camt.053` XML files, reconcile opening/closing control totals, and normalize transactions locally in browser RAM at **[wisebase.si/treasury](https://wisebase.si/treasury/?utm_source=github&utm_medium=checklist)** (zero bytes uploaded, verifiable in browser DevTools).
 
 ---
 
@@ -141,4 +141,4 @@ for stmt in root.findall(".//c:Stmt", ns):
 
 ## Live Browser Workbench (Zero Upload)
 
-Parse BAI2, SWIFT MT940, and ISO 20022 `camt.053` statements locally in your browser, verify opening-to-closing balance and control-sum reconciliation across files, and export normalized CSV/JSON workbooks at **[https://audit.intellifin.org/treasury/](https://audit.intellifin.org/treasury/?utm_source=github&utm_medium=checklist)**.
+Parse BAI2, SWIFT MT940, and ISO 20022 `camt.053` statements locally in your browser, verify opening-to-closing balance and control-sum reconciliation across files, and export normalized CSV/JSON workbooks at **[https://wisebase.si/treasury/](https://wisebase.si/treasury/?utm_source=github&utm_medium=checklist)**.
